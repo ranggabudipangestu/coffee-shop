@@ -1,0 +1,19 @@
+.stepper {
+  display: inline-flex;
+  border: 1px solid #bdc6bc;
+  border-radius: 5px;
+  align-items: center;
+}
+
+.stepper button, .stepper input {
+  border: 0;
+  background: transparent;
+  padding: 6px;
+  text-align: center;
+}
+
+.stepper input {
+  width: 3ch;
+  min-width: 30px;
+  padding-inline: 0;
+}

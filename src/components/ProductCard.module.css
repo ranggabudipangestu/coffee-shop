@@ -1,0 +1,81 @@
+.product {
+  background: white;
+  border: 1px solid #d5d8ce;
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.art {
+  height: 170px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.pouch {
+  display: grid;
+  place-items: center;
+  width: 86px;
+  height: 134px;
+  border-radius: 3px 3px 9px 6px;
+  border-block: 6px double #c8bd9e;
+  transform: rotate(-6deg);
+  background: linear-gradient(104deg,#e4d8bc,#fff8de 22%,#f1e7cc 85%,#cabe9d);
+  box-shadow: 6px 8px 10px #44361b30;
+}
+
+.label {
+  width: 75%;
+  padding: 7px 4px;
+  background: var(--ink);
+  text-align: center;
+  display: grid;
+  gap: 4px;
+  justify-items: center;
+}
+
+.label small {
+  font: bold 6px Arial, sans-serif;
+  letter-spacing: 1px;
+}
+
+.label i {
+  width: 28px;
+  height: 16px;
+  border-radius: 30px 30px 0 0;
+  background: repeating-linear-gradient(0deg, #29392c 0 2px, transparent 2px 4px);
+}
+
+.label b {
+  font: bold 13px/1 Georgia, serif;
+}
+
+.info {
+  padding: 16px;
+}
+
+.info > small {
+  font-size: .68rem;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+
+.info h3 {
+  font-size: 1.45rem;
+  margin: 7px 0 4px;
+}
+
+.info p {
+  color: #566158;
+  margin: 0 0 14px;
+  font-size: .88rem;
+}
+
+.buy {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}

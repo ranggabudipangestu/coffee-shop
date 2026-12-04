@@ -1,0 +1,18 @@
+.dialog {
+  color: inherit;
+  border-radius: 10px;
+  border: 1px solid #b4c0b4;
+  width: min(92vw, 400px);
+  padding: 22px;
+}
+
+.dialog::backdrop {
+  background: #17291fb0;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}

@@ -1,0 +1,85 @@
+:root {
+  font-family: 'DM Sans', Arial, sans-serif;
+  color: #22382d;
+  background: #faf9f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button, input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: white;
+  border: 1px solid #c6ccc4;
+  border-radius: 5px;
+  padding: 8px 12px;
+}
+
+button:disabled {
+  opacity: .45;
+  cursor: default;
+}
+
+:focus-visible {
+  outline: 3px solid #af672d;
+  outline-offset: 2px;
+}
+
+.container {
+  width: min(1240px, 92%);
+  margin: auto;
+}
+
+main {
+  padding: 34px 0 64px;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  margin: 0;
+  font-weight: normal;
+}
+
+h1 {
+  font-size: clamp(3rem, 6vw, 5rem);
+  letter-spacing: -.065em;
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 1.8rem;
+}
+
+.primary {
+  background: #284c38;
+  color: white;
+  border-color: #284c38;
+  font-weight: 600;
+}
+
+.primary:hover {
+  background: #183824;
+}
+
+.link {
+  background: transparent;
+  border: 0;
+  padding: 4px 0;
+  text-decoration: underline;
+}
+
+@media (max-width: 720px) {
+  main {
+    padding-top: 24px;
+  }
+}

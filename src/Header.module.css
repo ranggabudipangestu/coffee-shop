@@ -1,0 +1,26 @@
+.header {
+  border-bottom: 1px solid #d3d6cd;
+}
+
+.masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0;
+}
+
+.masthead strong {
+  font: bold 1.55rem Georgia, serif;
+  letter-spacing: -.06em;
+}
+
+.masthead span {
+  font-weight: normal;
+  font-style: italic;
+}
+
+.masthead a {
+  color: inherit;
+  font-weight: bold;
+  text-decoration: none;
+}
